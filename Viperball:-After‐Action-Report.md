@@ -3,12 +3,6 @@
 <strong>Total commits:</strong> 81 (64 non-merge)
 <strong>Total PRs:</strong> 39
 <strong>Codebase:</strong> ~40,000 lines of Python across 72 source files, 187 team rosters</p>
-
-
-<hr>
-<h3>The Story in One Paragraph</h3>
-<p>In roughly 30 hours, Viperball went from a game engine with basic play mechanics to a full-stack sports simulation platform. The engine grew a coaching staff system, 8 defensive schemes with AI, a trick play family, special teams with dynamic field position, injury-aware depth charts, and a player-skill dice roll system. The entire frontend was rewritten from Streamlit to NiceGUI. The app was containerized and deployed to Fly.io through a 12-PR deployment sprint. A fantasy betting system (DraftyQueenz) was overhauled. And tonight, the scoring system was torn down to its studs and rebuilt around actual player attributes rather than stacking multipliers — fixing the "200-point game" problem by making defense and talent matter.</p></body></html>
-
 <hr>
 <h3>Part 1: Tonight's Session (~30 minutes, 03:50 - 04:18 UTC)</h3>
 <p><strong>The problem:</strong> Games were producing absurd scores — 200+ points, 800+ yards. Every layer of the engine was multiplying yards on top of each other: momentum, coaching, scheme, home field, weather — stacking multiplicatively with no ceiling.</p>
