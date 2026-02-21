@@ -29,10 +29,8 @@ Phase | System | Status | Notes
 <h3>Backward Compatibility</h3>
 <p>Engine constructor now accepts optional <code>home_prestige</code>, <code>away_prestige</code>, <code>is_playoff</code>, <code>is_trap_game</code>. All default to neutral values — existing callers don't need to change anything.</p>
 <hr>
-<p>That should slot right into your captain's log. The tilt tuning is the main thing I'd flag for the next pass — the system is wired correctly but the numbers are conservative enough that it rarely fires.</p></body></html>
 
 
-<hr>
 <h2>VIPERBALL V2 Spec vs. Implementation — Gap Analysis</h2>
 <h3>Methodology</h3>
 <p>I searched every file in <code>engine/</code>, <code>viperball_v2/</code>, and supporting scripts for implementations of each spec subsystem. The primary engine is <code>engine/game_engine.py</code> (~308KB, ~7000 lines).</p>
