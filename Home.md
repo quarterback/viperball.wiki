@@ -1,1 +1,1 @@
-Welcome to the viperball wiki!
+Using the wiki's as a chance to write down things as it happens in the engine. Lots of rapid iteration!
