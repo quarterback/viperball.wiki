@@ -1,5 +1,4 @@
 **Date:** 2026-02-22
-**Branch:** `claude/improve-fantasy-app-menus-cRFqp`
 **Scope:** Full implementation of the V2.2 coaching personality layer
 
 ---
