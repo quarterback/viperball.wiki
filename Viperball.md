@@ -1,6 +1,4 @@
-<html><head></head><body><h1>Viperball</h1>
-<p><strong>A collegiate dynasty simulator for a sport that never existed — and plays like nothing you've seen.</strong></p>
-<hr>
+
 <h2>Where This Started</h2>
 <p>It started with a Reddit thread.</p>
 <p>Someone in r/CFB posted a hypothetical: <em>What if the entire 1894 Yale team came back to life and played a modern college football team?</em> The discussion spiraled into something more interesting than the original question — if early football teams played under rules closer to their own era, no forward pass, heavier emphasis on kicking, no specialized roles, what would a <em>modern</em> version of that game actually look like?</p>
